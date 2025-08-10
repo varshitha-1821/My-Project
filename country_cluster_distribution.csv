@@ -1,0 +1,545 @@
+country,0,1,2,3,4
+Argentina,20.0,3.0,6.0,2.0,1.0
+"Argentina, Brazil, France, Poland, Germany, Denmark",1.0,0.0,0.0,0.0,0.0
+"Argentina, Chile",0.0,0.0,1.0,0.0,0.0
+"Argentina, Chile, Peru",1.0,0.0,0.0,0.0,0.0
+"Argentina, France",0.0,0.0,1.0,0.0,0.0
+"Argentina, France, United States, Germany, Qatar",0.0,1.0,0.0,0.0,0.0
+"Argentina, Spain",4.0,0.0,2.0,0.0,0.0
+"Argentina, United States",1.0,0.0,0.0,0.0,0.0
+"Argentina, Uruguay, Serbia",1.0,0.0,0.0,0.0,0.0
+"Argentina, Uruguay, Spain, France",0.0,0.0,1.0,0.0,0.0
+Australia,21.0,2.0,2.0,4.0,5.0
+"Australia, Canada",1.0,0.0,0.0,0.0,0.0
+"Australia, France",0.0,1.0,0.0,0.0,0.0
+"Australia, France, Ireland",1.0,0.0,0.0,0.0,0.0
+"Australia, India",0.0,0.0,1.0,0.0,0.0
+"Australia, Iraq",1.0,0.0,0.0,0.0,0.0
+"Australia, United Arab Emirates",1.0,0.0,0.0,0.0,1.0
+"Australia, United Kingdom",0.0,0.0,0.0,0.0,1.0
+"Australia, United Kingdom, Canada",1.0,0.0,0.0,0.0,0.0
+"Australia, United Kingdom, United Arab Emirates, Canada",1.0,0.0,0.0,0.0,0.0
+"Australia, United States",6.0,0.0,0.0,0.0,0.0
+Austria,2.0,0.0,0.0,1.0,0.0
+"Austria, Czech Republic",0.0,0.0,0.0,1.0,0.0
+"Austria, United States",1.0,0.0,0.0,0.0,0.0
+Bangladesh,2.0,0.0,0.0,0.0,0.0
+Belgium,0.0,0.0,0.0,0.0,1.0
+"Belgium, France",2.0,0.0,0.0,0.0,1.0
+"Belgium, Ireland, Netherlands, Germany, Afghanistan",1.0,0.0,0.0,0.0,0.0
+"Belgium, United Kingdom, United States",1.0,0.0,0.0,0.0,0.0
+Brazil,26.0,5.0,5.0,1.0,5.0
+"Brazil, France",1.0,0.0,1.0,0.0,0.0
+"Brazil, France, Germany",0.0,0.0,1.0,0.0,0.0
+"Brazil, India, China, United States",1.0,0.0,0.0,0.0,0.0
+"Brazil, Netherlands, United States, Colombia, Austria, Germany",0.0,0.0,1.0,0.0,0.0
+Bulgaria,1.0,0.0,0.0,0.0,0.0
+"Bulgaria, United States",2.0,0.0,0.0,1.0,0.0
+"Bulgaria, United States, Spain, Canada",1.0,0.0,0.0,0.0,0.0
+Cambodia,1.0,0.0,0.0,0.0,0.0
+"Cambodia, United States",1.0,0.0,0.0,0.0,0.0
+Canada,73.0,1.0,4.0,12.0,14.0
+"Canada, Belgium",1.0,0.0,0.0,0.0,0.0
+"Canada, France, United States",1.0,0.0,0.0,0.0,0.0
+"Canada, Germany",0.0,0.0,0.0,1.0,0.0
+"Canada, Germany, France, United States",0.0,0.0,0.0,1.0,0.0
+"Canada, Hungary, United States",0.0,0.0,0.0,0.0,1.0
+"Canada, India",2.0,0.0,0.0,0.0,0.0
+"Canada, Ireland, United States",1.0,0.0,0.0,0.0,0.0
+"Canada, Japan, United States",1.0,0.0,0.0,0.0,0.0
+"Canada, Luxembourg",0.0,0.0,1.0,0.0,0.0
+"Canada, Mexico, Germany, South Africa",1.0,0.0,0.0,0.0,0.0
+"Canada, Nigeria",1.0,0.0,0.0,0.0,0.0
+"Canada, Norway",1.0,0.0,0.0,0.0,0.0
+"Canada, South Africa",0.0,0.0,0.0,0.0,1.0
+"Canada, South Korea, United States",0.0,0.0,0.0,1.0,0.0
+"Canada, Spain",1.0,0.0,0.0,0.0,0.0
+"Canada, Spain, France",1.0,0.0,0.0,0.0,0.0
+"Canada, United Kingdom",0.0,0.0,0.0,0.0,1.0
+"Canada, United Kingdom, United States",2.0,0.0,0.0,0.0,0.0
+"Canada, United States",15.0,1.0,3.0,5.0,2.0
+"Canada, United States, Cayman Islands",0.0,1.0,0.0,0.0,0.0
+"Canada, United States, Germany",1.0,0.0,0.0,0.0,0.0
+"Canada, United States, India, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"Canada, United States, United Kingdom",2.0,0.0,0.0,0.0,0.0
+Chile,5.0,1.0,1.0,0.0,4.0
+"Chile, Argentina",1.0,0.0,0.0,0.0,0.0
+"Chile, Argentina, France, Spain, United States",1.0,0.0,0.0,0.0,0.0
+"Chile, France",1.0,0.0,0.0,0.0,0.0
+"Chile, Peru",1.0,0.0,0.0,0.0,0.0
+"Chile, Spain, Argentina, Germany",0.0,0.0,1.0,0.0,0.0
+"Chile, United States, France",1.0,0.0,0.0,0.0,0.0
+China,14.0,1.0,1.0,3.0,3.0
+"China, Canada, United States",2.0,0.0,0.0,0.0,0.0
+"China, Hong Kong",11.0,0.0,0.0,1.0,1.0
+"China, Hong Kong, United States",1.0,0.0,0.0,0.0,0.0
+"China, India, Nepal",1.0,0.0,0.0,0.0,0.0
+"China, Japan",0.0,1.0,0.0,0.0,0.0
+"China, Morocco, Hong Kong",1.0,0.0,0.0,0.0,0.0
+"China, Spain, South Korea, United States",1.0,0.0,0.0,0.0,0.0
+"China, Taiwan",0.0,0.0,1.0,0.0,0.0
+"China, United States",2.0,0.0,0.0,0.0,0.0
+"China, United States, Australia",1.0,0.0,0.0,0.0,0.0
+"China, United States, United Kingdom",1.0,0.0,0.0,0.0,0.0
+Colombia,5.0,1.0,2.0,1.0,1.0
+"Colombia, Mexico",1.0,0.0,0.0,0.0,0.0
+"Colombia, Mexico, United States",1.0,0.0,0.0,0.0,0.0
+"Colombia, Peru, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"Croatia, Slovenia, Serbia, Montenegro",0.0,0.0,0.0,1.0,0.0
+"Czech Republic, Slovakia",1.0,0.0,0.0,0.0,0.0
+"Czech Republic, United Kingdom, France",1.0,0.0,0.0,0.0,0.0
+"Czech Republic, United States",1.0,0.0,0.0,0.0,0.0
+Denmark,4.0,0.0,0.0,1.0,2.0
+"Denmark, Brazil, France, Portugal, Sweden",1.0,0.0,0.0,0.0,0.0
+"Denmark, France, Belgium, Italy, Netherlands, United States, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"Denmark, France, Poland",1.0,0.0,0.0,0.0,0.0
+"Denmark, France, United States, Sweden",1.0,0.0,0.0,0.0,0.0
+"Denmark, Germany, Belgium, United Kingdom, France",1.0,0.0,0.0,0.0,0.0
+"Denmark, Germany, Belgium, United Kingdom, France, Sweden",0.0,0.0,0.0,0.0,1.0
+"Denmark, Sweden, Israel, United States",1.0,0.0,0.0,0.0,0.0
+"Denmark, United Kingdom, South Africa, Sweden, Belgium",1.0,0.0,0.0,0.0,0.0
+"Denmark, United Kingdom, Sweden",1.0,0.0,0.0,0.0,0.0
+Egypt,46.0,5.0,6.0,9.0,21.0
+"Egypt, Algeria",0.0,0.0,0.0,1.0,0.0
+"Egypt, Austria, United States",1.0,0.0,0.0,0.0,0.0
+"Egypt, France",1.0,0.0,1.0,0.0,0.0
+"Finland, Sweden, Norway, Latvia, Germany",0.0,1.0,0.0,0.0,0.0
+"Finland, United States",0.0,0.0,0.0,0.0,1.0
+France,47.0,4.0,2.0,8.0,5.0
+"France, Algeria",1.0,0.0,0.0,0.0,0.0
+"France, Belgium",14.0,2.0,0.0,3.0,5.0
+"France, Belgium, China, United States",1.0,0.0,0.0,0.0,0.0
+"France, Belgium, Italy",1.0,0.0,0.0,0.0,0.0
+"France, Belgium, Luxembourg, Cambodia,",1.0,0.0,0.0,0.0,0.0
+"France, Belgium, Luxembourg, Romania, Canada, United States",1.0,0.0,0.0,0.0,0.0
+"France, Belgium, Spain",0.0,1.0,0.0,0.0,0.0
+"France, Belgium, United States",1.0,0.0,0.0,0.0,0.0
+"France, Brazil, Spain, Belgium",1.0,0.0,0.0,0.0,0.0
+"France, Canada",0.0,1.0,0.0,0.0,1.0
+"France, Canada, Belgium",0.0,0.0,0.0,1.0,0.0
+"France, Canada, China, Cambodia",1.0,0.0,0.0,0.0,0.0
+"France, Canada, Italy, United States, China",1.0,0.0,0.0,0.0,0.0
+"France, Canada, United States",0.0,0.0,0.0,0.0,1.0
+"France, China, Japan, United States",1.0,0.0,0.0,0.0,0.0
+"France, Egypt",2.0,0.0,0.0,1.0,0.0
+"France, Germany, Czech Republic, Belgium",1.0,0.0,0.0,0.0,0.0
+"France, Germany, Switzerland",1.0,0.0,0.0,0.0,0.0
+"France, Iran, United States",0.0,0.0,1.0,0.0,0.0
+"France, Japan",1.0,0.0,0.0,0.0,0.0
+"France, Lebanon",1.0,0.0,0.0,0.0,0.0
+"France, Lebanon, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"France, Luxembourg, Canada",1.0,0.0,0.0,0.0,0.0
+"France, Luxembourg, United States",1.0,0.0,0.0,0.0,0.0
+"France, Malta, United States",1.0,0.0,0.0,0.0,0.0
+"France, Morocco",0.0,0.0,0.0,0.0,1.0
+"France, Netherlands, Singapore",1.0,0.0,0.0,0.0,0.0
+"France, Norway, Lebanon, Belgium",1.0,0.0,0.0,0.0,0.0
+"France, Qatar",1.0,0.0,0.0,0.0,0.0
+"France, Senegal, Belgium",0.0,1.0,0.0,0.0,0.0
+"France, South Korea, Japan",1.0,0.0,0.0,1.0,0.0
+"France, Switzerland, Spain, United States, United Arab Emirates",1.0,0.0,0.0,0.0,0.0
+"France, United Kingdom, India",0.0,0.0,0.0,0.0,1.0
+"France, United Kingdom, United States",1.0,0.0,0.0,1.0,0.0
+"France, United States",2.0,0.0,0.0,2.0,0.0
+"France, United States, Mexico",1.0,0.0,0.0,0.0,0.0
+"Georgia, Germany, France",1.0,0.0,0.0,0.0,0.0
+Germany,19.0,3.0,4.0,4.0,6.0
+"Germany, Australia",0.0,1.0,0.0,0.0,0.0
+"Germany, Belgium",1.0,0.0,0.0,0.0,0.0
+"Germany, Canada, United States",1.0,0.0,0.0,0.0,0.0
+"Germany, China, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"Germany, France, Luxembourg, United Kingdom, United States",0.0,0.0,0.0,0.0,1.0
+"Germany, France, United States, Canada, United Kingdom",0.0,0.0,0.0,1.0,0.0
+"Germany, Jordan, Netherlands",0.0,0.0,1.0,0.0,0.0
+"Germany, Sri Lanka",1.0,0.0,0.0,0.0,0.0
+"Germany, United Kingdom",1.0,0.0,1.0,0.0,0.0
+"Germany, United Kingdom, United States",0.0,0.0,1.0,0.0,0.0
+"Germany, United States",7.0,0.0,0.0,2.0,0.0
+"Germany, United States, Canada",1.0,0.0,0.0,0.0,0.0
+"Germany, United States, France",1.0,0.0,0.0,0.0,0.0
+"Germany, United States, Hong Kong, Singapore",1.0,0.0,0.0,0.0,0.0
+"Germany, United States, United Kingdom, Canada",1.0,0.0,0.0,0.0,0.0
+Ghana,2.0,0.0,0.0,0.0,1.0
+"Ghana, United States",1.0,0.0,0.0,0.0,0.0
+Guatemala,1.0,0.0,0.0,0.0,0.0
+Hong Kong,32.0,6.0,4.0,3.0,3.0
+"Hong Kong, China",14.0,1.0,0.0,0.0,1.0
+"Hong Kong, China, Singapore",1.0,0.0,0.0,0.0,0.0
+"Hong Kong, China, United States",2.0,0.0,0.0,0.0,0.0
+"Hong Kong, Iceland, United States",1.0,0.0,0.0,0.0,0.0
+"Hong Kong, Taiwan",0.0,1.0,0.0,0.0,0.0
+"Hong Kong, United States",2.0,0.0,0.0,0.0,2.0
+Hungary,4.0,0.0,0.0,0.0,0.0
+Iceland,2.0,0.0,0.0,0.0,0.0
+"Iceland, Sweden, Belgium",1.0,0.0,0.0,0.0,0.0
+India,525.0,85.0,58.0,38.0,126.0
+"India, Australia",0.0,0.0,0.0,0.0,1.0
+"India, Canada",1.0,0.0,0.0,0.0,0.0
+"India, France",3.0,0.0,1.0,0.0,1.0
+"India, Germany",1.0,0.0,0.0,1.0,0.0
+"India, Germany, Austria",1.0,0.0,0.0,0.0,0.0
+"India, Iran",1.0,0.0,0.0,0.0,0.0
+"India, Japan",1.0,0.0,0.0,0.0,0.0
+"India, Malaysia",1.0,0.0,0.0,0.0,0.0
+"India, Mexico",1.0,0.0,0.0,0.0,0.0
+"India, Nepal",1.0,0.0,0.0,0.0,0.0
+"India, Pakistan",1.0,0.0,0.0,0.0,0.0
+"India, Soviet Union",1.0,0.0,0.0,0.0,1.0
+"India, Switzerland",0.0,0.0,1.0,0.0,0.0
+"India, Turkey",1.0,0.0,0.0,0.0,0.0
+"India, United Kingdom",0.0,0.0,0.0,1.0,0.0
+"India, United Kingdom, Canada, United States",1.0,0.0,0.0,0.0,0.0
+"India, United Kingdom, China, Canada, Japan, South Korea, United States",1.0,0.0,0.0,0.0,0.0
+"India, United States",6.0,0.0,0.0,0.0,3.0
+Indonesia,33.0,12.0,4.0,6.0,12.0
+"Indonesia, Netherlands",0.0,0.0,0.0,0.0,1.0
+"Indonesia, Singapore",2.0,0.0,0.0,0.0,0.0
+"Indonesia, South Korea, Singapore",0.0,0.0,0.0,0.0,1.0
+"Indonesia, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"Indonesia, United States",0.0,0.0,1.0,0.0,0.0
+"Iran, France",1.0,0.0,0.0,0.0,0.0
+Ireland,6.0,0.0,0.0,0.0,0.0
+"Ireland, Canada",1.0,0.0,0.0,0.0,0.0
+"Ireland, Canada, Luxembourg, United States, United Kingdom, Philippines, India",1.0,0.0,0.0,0.0,0.0
+"Ireland, Canada, United Kingdom, United States",0.0,0.0,0.0,0.0,1.0
+"Ireland, France, Iceland, United States, Mexico, Belgium, United Kingdom, Hong Kong",1.0,0.0,0.0,0.0,0.0
+"Ireland, Luxembourg, Belgium",1.0,0.0,0.0,0.0,0.0
+"Ireland, South Africa",1.0,0.0,0.0,0.0,0.0
+"Ireland, United Kingdom",0.0,0.0,1.0,0.0,0.0
+"Ireland, United Kingdom, Greece, France, Netherlands",1.0,0.0,0.0,0.0,0.0
+"Ireland, United Kingdom, United States",1.0,0.0,0.0,0.0,0.0
+"Ireland, United States",1.0,0.0,0.0,0.0,0.0
+"Ireland, United States, France",1.0,0.0,0.0,0.0,0.0
+Israel,3.0,0.0,0.0,0.0,1.0
+"Israel, Germany",1.0,0.0,0.0,0.0,0.0
+"Israel, Germany, France",1.0,0.0,0.0,0.0,0.0
+"Israel, Germany, Poland, Luxembourg, Belgium, France, United States",1.0,0.0,0.0,0.0,0.0
+"Israel, Sweden, Germany, Netherlands",1.0,0.0,0.0,0.0,0.0
+"Israel, United States",2.0,0.0,0.0,1.0,0.0
+Italy,16.0,0.0,4.0,3.0,2.0
+"Italy, Belgium",1.0,0.0,0.0,0.0,0.0
+"Italy, Canada, France",0.0,0.0,0.0,0.0,1.0
+"Italy, France",2.0,0.0,0.0,2.0,0.0
+"Italy, France, Switzerland",0.0,0.0,0.0,1.0,0.0
+"Italy, Switzerland, Albania, Poland",1.0,0.0,0.0,0.0,0.0
+"Italy, Switzerland, France, Germany",0.0,0.0,0.0,1.0,0.0
+"Italy, Turkey",0.0,0.0,0.0,1.0,0.0
+"Italy, United States",2.0,0.0,0.0,0.0,0.0
+"Jamaica, United States",0.0,0.0,0.0,1.0,0.0
+Japan,54.0,2.0,5.0,8.0,7.0
+"Japan, United States",5.0,0.0,0.0,0.0,0.0
+Kenya,0.0,0.0,0.0,2.0,0.0
+"Kenya, United States",0.0,0.0,0.0,0.0,1.0
+Kuwait,3.0,0.0,1.0,0.0,0.0
+Lebanon,6.0,1.0,0.0,0.0,1.0
+"Lebanon, Canada, France",1.0,0.0,0.0,0.0,0.0
+"Lebanon, France",0.0,0.0,0.0,1.0,0.0
+"Lebanon, Qatar",1.0,0.0,0.0,0.0,0.0
+"Lebanon, United Arab Emirates, France, Switzerland, Germany",1.0,0.0,0.0,0.0,0.0
+"Lebanon, United States, United Arab Emirates",0.0,0.0,0.0,0.0,1.0
+Malaysia,9.0,1.0,1.0,4.0,1.0
+Mexico,39.0,3.0,8.0,6.0,3.0
+"Mexico, Argentina",1.0,0.0,0.0,0.0,0.0
+"Mexico, Finland",0.0,0.0,0.0,1.0,0.0
+"Mexico, France",0.0,1.0,0.0,0.0,0.0
+"Mexico, Netherlands",1.0,0.0,0.0,0.0,0.0
+"Mexico, Spain",4.0,0.0,0.0,0.0,0.0
+"Mexico, United States",3.0,0.0,2.0,0.0,2.0
+Namibia,1.0,0.0,0.0,0.0,0.0
+Netherlands,9.0,0.0,0.0,1.0,2.0
+"Netherlands, Belgium",1.0,0.0,0.0,0.0,0.0
+"Netherlands, Belgium, Germany, Jordan",0.0,0.0,0.0,1.0,0.0
+"Netherlands, Belgium, United Kingdom, United States",1.0,0.0,0.0,0.0,0.0
+"Netherlands, Denmark, South Africa",1.0,0.0,0.0,0.0,0.0
+"Netherlands, Germany, Denmark, United Kingdom",1.0,0.0,0.0,0.0,0.0
+New Zealand,4.0,0.0,1.0,1.0,3.0
+"New Zealand, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"New Zealand, United Kingdom, Australia",1.0,0.0,0.0,0.0,0.0
+"New Zealand, United States",2.0,0.0,0.0,0.0,0.0
+Nigeria,35.0,4.0,10.0,8.0,7.0
+"Nigeria, United Kingdom",1.0,0.0,0.0,0.0,0.0
+Norway,3.0,0.0,1.0,0.0,1.0
+"Norway, Denmark, Netherlands, Sweden",0.0,0.0,1.0,0.0,0.0
+"Norway, Denmark, Sweden",1.0,0.0,0.0,0.0,0.0
+"Norway, Germany",1.0,0.0,0.0,0.0,0.0
+"Norway, Iceland, United States",1.0,0.0,0.0,0.0,0.0
+"Norway, United Kingdom, France, Ireland",1.0,0.0,0.0,0.0,0.0
+Pakistan,10.0,2.0,0.0,0.0,3.0
+"Pakistan, Norway, United States",1.0,0.0,0.0,0.0,0.0
+"Pakistan, United Arab Emirates",0.0,0.0,0.0,0.0,1.0
+"Pakistan, United States",1.0,0.0,0.0,0.0,0.0
+"Paraguay, Argentina",0.0,0.0,0.0,1.0,0.0
+Peru,1.0,1.0,1.0,0.0,0.0
+"Peru, Germany, Norway",0.0,0.0,1.0,0.0,0.0
+Philippines,37.0,14.0,6.0,5.0,8.0
+"Philippines, Canada, United Kingdom, United States",1.0,0.0,0.0,0.0,0.0
+"Philippines, Qatar",1.0,0.0,0.0,0.0,0.0
+"Philippines, Singapore",1.0,0.0,0.0,0.0,0.0
+"Philippines, United States",0.0,0.0,0.0,1.0,0.0
+Poland,11.0,3.0,1.0,1.0,0.0
+"Poland,",0.0,0.0,0.0,1.0,0.0
+"Poland, United States",0.0,0.0,0.0,1.0,0.0
+"Poland, West Germany",0.0,0.0,0.0,1.0,0.0
+"Portugal, France, Poland, United States",1.0,0.0,0.0,0.0,0.0
+"Portugal, Spain",1.0,0.0,0.0,0.0,0.0
+Romania,3.0,0.0,0.0,2.0,1.0
+"Romania, Bulgaria, Hungary",1.0,0.0,0.0,0.0,0.0
+"Romania, France, Switzerland, Germany",1.0,0.0,0.0,0.0,0.0
+"Romania, United States",1.0,0.0,0.0,0.0,0.0
+Russia,1.0,0.0,0.0,1.0,0.0
+"Russia, Poland, Serbia",1.0,0.0,0.0,0.0,0.0
+"Russia, United States",1.0,0.0,0.0,0.0,0.0
+"Russia, United States, China",1.0,0.0,0.0,0.0,0.0
+Saudi Arabia,3.0,0.0,1.0,0.0,1.0
+"Saudi Arabia, Netherlands, Germany, Jordan, United Arab Emirates, United States",0.0,0.0,0.0,0.0,1.0
+"Saudi Arabia, United Arab Emirates",0.0,0.0,0.0,0.0,1.0
+"Serbia, South Korea, Slovenia",1.0,0.0,0.0,0.0,0.0
+"Serbia, United States",2.0,0.0,0.0,0.0,0.0
+Singapore,3.0,0.0,1.0,1.0,1.0
+"Singapore, France",1.0,0.0,0.0,0.0,0.0
+"Singapore, Japan, France",0.0,0.0,1.0,0.0,0.0
+"Singapore, Malaysia",1.0,0.0,0.0,0.0,0.0
+"Singapore, United States",0.0,0.0,0.0,0.0,1.0
+"Slovenia, Croatia, Germany, Czech Republic, Qatar",1.0,0.0,0.0,0.0,0.0
+"Somalia, Kenya, Sudan, South Africa, United States",1.0,0.0,0.0,0.0,0.0
+South Africa,14.0,3.0,1.0,0.0,1.0
+"South Africa, Angola",1.0,0.0,0.0,0.0,0.0
+"South Africa, China, United States",0.0,0.0,0.0,1.0,0.0
+"South Africa, Germany, Netherlands, France",0.0,0.0,0.0,1.0,0.0
+"South Africa, Nigeria",1.0,0.0,0.0,0.0,0.0
+"South Africa, United States",3.0,0.0,0.0,0.0,1.0
+"South Africa, United States, Germany",1.0,0.0,0.0,0.0,0.0
+"South Africa, United States, New Zealand, Canada",1.0,0.0,0.0,0.0,0.0
+South Korea,29.0,0.0,6.0,7.0,1.0
+"South Korea, China, United States",1.0,0.0,0.0,0.0,0.0
+"South Korea, Czech Republic",1.0,0.0,0.0,0.0,0.0
+"South Korea, Japan",1.0,0.0,0.0,0.0,0.0
+"South Korea, United States",2.0,0.0,0.0,0.0,0.0
+"Soviet Union, India",1.0,0.0,0.0,0.0,0.0
+Spain,43.0,7.0,8.0,10.0,15.0
+"Spain, Argentina",2.0,0.0,0.0,0.0,0.0
+"Spain, Belgium",0.0,0.0,0.0,1.0,0.0
+"Spain, Belgium, Switzerland, United States, China, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"Spain, Canada, United States",1.0,0.0,0.0,0.0,0.0
+"Spain, Colombia",0.0,0.0,1.0,0.0,0.0
+"Spain, France",5.0,0.0,0.0,0.0,0.0
+"Spain, France, Canada",1.0,0.0,0.0,0.0,0.0
+"Spain, France, Italy",1.0,0.0,0.0,0.0,0.0
+"Spain, France, United States",0.0,0.0,1.0,0.0,0.0
+"Spain, France, Uruguay",1.0,0.0,0.0,0.0,0.0
+"Spain, Germany",3.0,0.0,0.0,0.0,0.0
+"Spain, Italy",1.0,0.0,0.0,0.0,0.0
+"Spain, Italy, Argentina",0.0,0.0,0.0,1.0,0.0
+"Spain, Mexico",2.0,0.0,0.0,0.0,0.0
+"Spain, Mexico, France",0.0,0.0,0.0,1.0,0.0
+"Spain, Portugal",1.0,0.0,0.0,0.0,0.0
+"Spain, Switzerland",1.0,0.0,0.0,0.0,0.0
+"Spain, Thailand, United States",1.0,0.0,0.0,0.0,0.0
+"Spain, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"Spain, United Kingdom, United States",1.0,0.0,0.0,0.0,0.0
+"Spain, United States",0.0,1.0,0.0,0.0,0.0
+Sweden,2.0,0.0,0.0,1.0,0.0
+"Sweden, Czech Republic, United Kingdom, Denmark, Netherlands",1.0,0.0,0.0,0.0,0.0
+"Sweden, Netherlands",1.0,0.0,0.0,0.0,0.0
+"Sweden, United Kingdom, Finland",1.0,0.0,0.0,0.0,0.0
+Switzerland,0.0,0.0,0.0,0.0,1.0
+"Switzerland, France",0.0,1.0,0.0,0.0,0.0
+"Switzerland, France, Belgium, United States",1.0,0.0,0.0,0.0,0.0
+"Switzerland, United Kingdom, United States",1.0,0.0,0.0,0.0,0.0
+"Switzerland, United States",1.0,0.0,0.0,0.0,0.0
+"Switzerland, Vatican City, Italy, Germany, France",1.0,0.0,0.0,0.0,0.0
+Taiwan,10.0,1.0,1.0,3.0,0.0
+"Taiwan, China, France, United States",1.0,0.0,0.0,0.0,0.0
+"Taiwan, Hong Kong, United States, China",0.0,0.0,1.0,0.0,0.0
+"Taiwan, Malaysia",0.0,0.0,0.0,1.0,0.0
+Thailand,21.0,2.0,0.0,7.0,7.0
+"Thailand, Canada, United States",0.0,0.0,0.0,0.0,1.0
+"Thailand, China, United States",1.0,0.0,0.0,0.0,0.0
+"Thailand, United States",1.0,0.0,0.0,0.0,0.0
+Turkey,38.0,8.0,10.0,5.0,15.0
+"Turkey, France, Germany, Poland",0.0,0.0,0.0,0.0,1.0
+"Turkey, India",1.0,0.0,0.0,0.0,0.0
+"Turkey, South Korea",1.0,0.0,0.0,0.0,0.0
+"Turkey, United States",1.0,0.0,0.0,0.0,1.0
+United Arab Emirates,6.0,1.0,0.0,2.0,1.0
+"United Arab Emirates, Jordan",1.0,0.0,0.0,0.0,0.0
+"United Arab Emirates, Jordan, Lebanon",0.0,0.0,0.0,0.0,1.0
+"United Arab Emirates, Romania",1.0,0.0,0.0,0.0,0.0
+"United Arab Emirates, United Kingdom, India",1.0,0.0,0.0,0.0,0.0
+"United Arab Emirates, United States",1.0,0.0,0.0,0.0,1.0
+"United Arab Emirates, United States, United Kingdom",1.0,0.0,0.0,0.0,0.0
+United Kingdom,127.0,3.0,16.0,15.0,13.0
+"United Kingdom, Australia, Canada, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Belgium",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Brazil, Germany",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Canada",1.0,0.0,0.0,0.0,1.0
+"United Kingdom, Canada, France, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Canada, Italy",0.0,0.0,0.0,1.0,0.0
+"United Kingdom, Canada, United States",1.0,0.0,0.0,0.0,2.0
+"United Kingdom, Canada, United States, Cayman Islands",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, Canada, United States, Germany",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, China, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, China, United States, India",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Czech Republic, Germany, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Czech Republic, United States, Germany, Bahamas",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Denmark, Canada, Croatia",0.0,0.0,0.0,1.0,0.0
+"United Kingdom, Egypt, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France",4.0,0.0,0.0,0.0,1.0
+"United Kingdom, France, Belgium",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, Belgium, Canada, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, Belgium, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, Belgium, United States, China",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, Canada, Belgium, United States",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, France, Germany",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, Germany, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, United States",4.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, United States, Belgium",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, France, United States, Belgium, Luxembourg, China, Germany",0.0,0.0,0.0,1.0,0.0
+"United Kingdom, Germany",2.0,0.0,1.0,0.0,0.0
+"United Kingdom, Germany, Canada",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Germany, Canada, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Germany, France, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Germany, United Arab Emirates, New Zealand",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, Germany, United States",0.0,1.0,0.0,0.0,0.0
+"United Kingdom, Germany, United States, France",0.0,0.0,0.0,1.0,0.0
+"United Kingdom, Hungary, Australia",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, India",2.0,0.0,0.0,0.0,0.0
+"United Kingdom, India, Sweden",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, India, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Ireland",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Ireland, United States",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, Italy",2.0,0.0,0.0,0.0,0.0
+"United Kingdom, Italy, Israel, Peru, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Japan, United States",2.0,2.0,0.0,0.0,0.0
+"United Kingdom, Jordan, Qatar, Iran",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, Kenya",0.0,0.0,0.0,1.0,0.0
+"United Kingdom, Lithuania",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Malawi",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, New Zealand",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, Nigeria",1.0,0.0,0.0,0.0,1.0
+"United Kingdom, Norway, Denmark, Germany, Sweden",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, Pakistan",0.0,0.0,0.0,0.0,1.0
+"United Kingdom, Poland",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Poland, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Russia",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Russia, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, South Africa",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, South Korea",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Spain, Belgium",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Spain, United States",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Spain, United States, Germany",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, Thailand",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, United States",32.0,3.0,5.0,4.0,5.0
+"United Kingdom, United States, Australia",1.0,0.0,0.0,0.0,1.0
+"United Kingdom, United States, Canada",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, United States, Dominican Republic",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, United States, France",0.0,0.0,0.0,1.0,0.0
+"United Kingdom, United States, France, Germany",1.0,0.0,0.0,0.0,0.0
+"United Kingdom, United States, Germany, Denmark, Belgium, Japan",0.0,1.0,0.0,0.0,0.0
+"United Kingdom, United States, Japan",0.0,0.0,1.0,0.0,0.0
+"United Kingdom, United States, Morocco",0.0,0.0,1.0,0.0,0.0
+"United Kingdom, United States, Spain, Germany, Greece, Canada",1.0,0.0,0.0,0.0,0.0
+United States,1050.0,58.0,165.0,159.0,221.0
+"United States, Argentina",1.0,0.0,0.0,0.0,0.0
+"United States, Australia",6.0,0.0,1.0,1.0,3.0
+"United States, Australia, Mexico",0.0,0.0,0.0,0.0,1.0
+"United States, Australia, South Africa, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"United States, Belgium, Canada",0.0,0.0,0.0,0.0,1.0
+"United States, Bermuda, Ecuador",1.0,0.0,0.0,0.0,0.0
+"United States, Brazil",0.0,0.0,0.0,0.0,1.0
+"United States, Bulgaria",2.0,0.0,0.0,1.0,0.0
+"United States, Cambodia",1.0,0.0,0.0,0.0,0.0
+"United States, Canada",23.0,0.0,1.0,5.0,10.0
+"United States, Canada, Belgium, United Kingdom",0.0,0.0,0.0,1.0,0.0
+"United States, Canada, China",1.0,0.0,0.0,0.0,0.0
+"United States, Canada, France",1.0,0.0,0.0,0.0,0.0
+"United States, Canada, Germany",1.0,0.0,0.0,0.0,0.0
+"United States, Canada, Indonesia, United Kingdom, China, Singapore",1.0,0.0,0.0,0.0,0.0
+"United States, Canada, Ireland",0.0,0.0,0.0,0.0,1.0
+"United States, Canada, Japan, Panama",0.0,0.0,1.0,0.0,0.0
+"United States, Canada, United Kingdom",0.0,0.0,0.0,0.0,2.0
+"United States, Chile",0.0,0.0,0.0,0.0,1.0
+"United States, Chile, Israel",0.0,0.0,1.0,0.0,0.0
+"United States, China",4.0,0.0,1.0,2.0,0.0
+"United States, China, Canada",1.0,0.0,0.0,0.0,0.0
+"United States, China, Colombia",1.0,0.0,0.0,0.0,0.0
+"United States, China, Hong Kong",0.0,0.0,0.0,1.0,0.0
+"United States, Czech Republic",2.0,0.0,0.0,0.0,0.0
+"United States, Czech Republic, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"United States, East Germany, West Germany",1.0,0.0,0.0,0.0,0.0
+"United States, France",7.0,0.0,1.0,0.0,2.0
+"United States, France, Canada, Belgium",1.0,0.0,0.0,0.0,0.0
+"United States, France, Canada, Lebanon, Qatar",1.0,0.0,0.0,0.0,0.0
+"United States, France, Canada, Spain",1.0,0.0,0.0,0.0,0.0
+"United States, France, Italy, United Kingdom",0.0,0.0,0.0,1.0,0.0
+"United States, France, Japan",0.0,0.0,0.0,0.0,1.0
+"United States, France, Mexico",1.0,0.0,0.0,0.0,0.0
+"United States, France, Serbia",1.0,0.0,0.0,0.0,0.0
+"United States, France, United Kingdom, Japan",1.0,0.0,0.0,0.0,0.0
+"United States, Germany",9.0,0.0,2.0,0.0,0.0
+"United States, Germany, Australia",0.0,0.0,1.0,0.0,0.0
+"United States, Germany, Canada",2.0,0.0,0.0,0.0,0.0
+"United States, Germany, Mexico",1.0,0.0,0.0,0.0,0.0
+"United States, Germany, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"United States, Germany, United Kingdom, Australia",1.0,0.0,0.0,0.0,0.0
+"United States, Germany, United Kingdom, Italy",1.0,0.0,0.0,0.0,0.0
+"United States, Greece",2.0,0.0,0.0,0.0,0.0
+"United States, Greece, Brazil",0.0,0.0,0.0,0.0,1.0
+"United States, Greece, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"United States, Hong Kong",3.0,0.0,0.0,0.0,0.0
+"United States, Hungary",1.0,0.0,0.0,0.0,0.0
+"United States, Iceland",0.0,1.0,0.0,0.0,0.0
+"United States, India",6.0,0.0,0.0,0.0,1.0
+"United States, India, Bangladesh",1.0,0.0,0.0,0.0,0.0
+"United States, India, South Korea, China",1.0,0.0,0.0,0.0,0.0
+"United States, India, United Arab Emirates",1.0,0.0,0.0,0.0,0.0
+"United States, Indonesia",1.0,0.0,0.0,0.0,0.0
+"United States, Ireland",2.0,0.0,1.0,0.0,0.0
+"United States, Israel, Italy, South Africa",1.0,0.0,0.0,0.0,0.0
+"United States, Israel, United Kingdom, Canada",1.0,0.0,0.0,0.0,0.0
+"United States, Italy",2.0,0.0,0.0,0.0,1.0
+"United States, Italy, United Kingdom, Liechtenstein",1.0,0.0,0.0,0.0,0.0
+"United States, Japan",3.0,0.0,0.0,1.0,0.0
+"United States, Malta, France, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"United States, Mexico",4.0,0.0,0.0,0.0,0.0
+"United States, Morocco",1.0,0.0,0.0,0.0,0.0
+"United States, New Zealand, United Kingdom",1.0,0.0,0.0,0.0,0.0
+"United States, Nicaragua",1.0,0.0,0.0,0.0,0.0
+"United States, Nigeria",1.0,0.0,0.0,0.0,0.0
+"United States, Norway, Canada",0.0,0.0,0.0,1.0,0.0
+"United States, Philippines",0.0,0.0,0.0,0.0,1.0
+"United States, Russia",2.0,0.0,0.0,0.0,0.0
+"United States, South Africa",2.0,0.0,0.0,0.0,1.0
+"United States, South Korea",1.0,0.0,0.0,0.0,0.0
+"United States, South Korea, Japan",1.0,0.0,0.0,0.0,0.0
+"United States, Spain",1.0,0.0,0.0,1.0,1.0
+"United States, Spain, Germany",0.0,0.0,1.0,0.0,0.0
+"United States, Spain, Italy",1.0,0.0,0.0,0.0,0.0
+"United States, Sweden",2.0,0.0,0.0,0.0,0.0
+"United States, Sweden, Norway",1.0,0.0,0.0,0.0,0.0
+"United States, Taiwan",0.0,0.0,0.0,0.0,1.0
+"United States, Thailand",1.0,0.0,0.0,0.0,0.0
+"United States, United Arab Emirates",3.0,0.0,0.0,0.0,0.0
+"United States, United Kingdom",21.0,1.0,2.0,2.0,2.0
+"United States, United Kingdom, Australia",2.0,0.0,1.0,0.0,0.0
+"United States, United Kingdom, Canada",0.0,0.0,0.0,1.0,0.0
+"United States, United Kingdom, Canada, China",1.0,0.0,0.0,0.0,0.0
+"United States, United Kingdom, Canada, Japan",0.0,1.0,0.0,0.0,0.0
+"United States, United Kingdom, Denmark, Sweden",1.0,0.0,0.0,0.0,0.0
+"United States, United Kingdom, France",2.0,0.0,1.0,0.0,0.0
+"United States, United Kingdom, France, Germany, Japan",1.0,0.0,0.0,0.0,0.0
+"United States, United Kingdom, Germany",0.0,0.0,0.0,1.0,0.0
+"United States, United Kingdom, India",1.0,0.0,0.0,0.0,0.0
+"United States, United Kingdom, Italy",1.0,0.0,0.0,0.0,0.0
+"United States, United Kingdom, Japan",1.0,0.0,0.0,0.0,0.0
+"United States, United Kingdom, Morocco",0.0,0.0,1.0,0.0,0.0
+"United States, United Kingdom, Spain, South Korea",1.0,0.0,0.0,0.0,0.0
+Uruguay,0.0,0.0,1.0,1.0,0.0
+"Uruguay, Argentina",1.0,0.0,0.0,0.0,0.0
+"Uruguay, Argentina, Germany, Spain",0.0,0.0,0.0,1.0,0.0
+"Uruguay, Argentina, Spain",1.0,0.0,0.0,0.0,0.0
+"Uruguay, Guatemala",1.0,0.0,0.0,0.0,0.0
+"Uruguay, Spain, Mexico",1.0,0.0,0.0,0.0,0.0
+Venezuela,0.0,0.0,0.0,0.0,1.0
+Vietnam,5.0,0.0,0.0,0.0,0.0
+Zimbabwe,0.0,0.0,1.0,0.0,0.0
